@@ -18,7 +18,6 @@ import { TiChartLineOutline } from "react-icons/ti";
 import { signout } from "@/actions/auth";
 import { cn } from "@/lib/utils/cn";
 
-import Button from "../ui/Button";
 import SignoutButton from "../ui/SignoutButton";
 
 const IconWrapper = ({
