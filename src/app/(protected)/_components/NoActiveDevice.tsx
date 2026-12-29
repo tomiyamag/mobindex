@@ -15,7 +15,7 @@ const NoActiveDevice = ({ href, content }: INoActiveDevice) => {
       <Panel
         footer={
           <div className="text-center font-bold">
-            Device Journey へようこそ 👋
+            Mobindex へようこそ 👋
           </div>
         }
       >

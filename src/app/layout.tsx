@@ -8,7 +8,7 @@ import { cn } from "@/lib/utils/cn";
 import QueryProvider from "@/providers/QueryProvider";
 
 export const metadata: Metadata = {
-  title: "Device Journey - あなたのモバイル遍歴を、スマートに管理。",
+  title: "Mobindex - あなたのモバイル遍歴を、スマートに管理。",
   description: "あなたのモバイル遍歴を、スマートに管理。",
 };
 

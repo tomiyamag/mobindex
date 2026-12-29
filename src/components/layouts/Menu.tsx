@@ -18,7 +18,6 @@ import { TiChartLineOutline } from "react-icons/ti";
 import { signout } from "@/actions/auth";
 import { cn } from "@/lib/utils/cn";
 
-import Button from "../ui/Button";
 import SignoutButton from "../ui/SignoutButton";
 
 const IconWrapper = ({
@@ -121,7 +120,7 @@ const Menu = () => {
           <div className="flex gap-2 items-center justify-between">
             <div>
               <a
-                href="https://github.com/tomiyamag/device-journey/issues"
+                href="https://github.com/tomiyamag/mobindex/issues"
                 target="_blank"
                 rel="noreferrer noopener"
                 className="text-sm font-bold text-white text-shadow-sm hover:underline"
