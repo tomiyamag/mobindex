@@ -14,7 +14,7 @@ export default function LoginPage({ searchParams }: Props) {
     <Suspense>
       <AuthLayoutContainer
         type="login"
-        title="Device Journey にログイン"
+        title="Mobindex にログイン"
         description="あなたのモバイル遍歴を、スマートに管理。"
         searchParams={searchParams}
       />

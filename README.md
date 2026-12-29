@@ -1,4 +1,4 @@
-# Device Journey
+# Mobindex
 
 これまで使用してきたモバイル端末の遍歴を記録・管理するアプリケーション。  
 「あの時、何のスマホを使ってたっけ？」をなくし、愛機たちとの思い出をログとして残すことができます。
@@ -16,7 +16,7 @@ Supabase をバックエンドに採用し、Next.js (App Router) と Server Act
 
 ### URL
 
-https://device-journey.vercel.app/
+https://mobindex-web.vercel.app/
 
 #### テストアカウント（登録情報あり）
 
